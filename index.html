@@ -667,7 +667,7 @@ const CONFIG = {
   function whaleOverviewPanel() {
     const labels = ['BTC', 'ETH', 'GOLD'];
     const keys = ['BTC', 'ETH', 'xyz:GOLD'];
-    const size = value => Math.abs(value).toLocaleString('en-US', {maximumFractionDigits: 2});
+    const size = value => Math.abs(value).toLocaleString('en-US', {maximumFractionDigits: Math.abs(value) > 0 && Math.abs(value) < 0.01 ? 8 : 2});
     const rows = CONFIG.traders.map(trader => {
       const entry = reports?.[trader.user];
       const stamp = Number.isFinite(Date.parse(entry?.updatedAt)) ? new Date(entry.updatedAt).toLocaleString('zh-TW', {timeZone:'Asia/Taipei',hour12:false}) : '時間未知';
@@ -675,7 +675,7 @@ const CONFIG = {
         const quantity = entry?.quantities?.[i];
         const valid = entry?.marketStatus?.[key]?.ok === true && Number.isFinite(quantity);
         if (!valid) return '<div><span class="analysis-meta">'+labels[i]+'</span><strong>未知</strong><span class="analysis-meta">缺有效市場快照</span></div>';
-        const position = quantity === 0 ? '無倉' : (quantity > 0 ? '多 ' : '空 ') + size(quantity);
+        const position = quantity === 0 ? '無倉' : (quantity > 0 ? '多 ' : '空 ') + size(quantity) + (Math.abs(quantity) < 0.01 ? '（微量）' : '');
         const prior = entry?.previousQuantities?.[i];
         let change = '建立基準';
         if (Number.isFinite(prior) && Number.isFinite(Date.parse(entry?.from))) {

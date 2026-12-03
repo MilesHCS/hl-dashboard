@@ -67,3 +67,11 @@ test('a valid flat snapshot and a stale-data warning remain separate states',()=
   assert.doesNotMatch(warning,/缺有效市場快照/);
   assert.match(view(old).analysisFreshness({...old,updatedAt:'invalid-time'}),/資料時間未知/);
 });
+
+test('small nonzero long and short quantities remain visible instead of rounding to zero',()=>{
+  const result=cells(view(entry({quantities:[0.0046,-0.0000046,0],previousQuantities:null})).whaleOverviewPanel());
+  assert.match(result[0].position,/^多 0\.0046(?:（微量）)?$/);
+  assert.match(result[1].position,/^空 0\.0000046(?:（微量）)?$/);
+  assert.equal(result[2].position,'無倉');
+  assert.deepEqual(result.map(cell=>cell.change),['建立基準','建立基準','建立基準']);
+});
