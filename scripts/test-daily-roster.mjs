@@ -16,19 +16,24 @@ test('dashboard roster matches the six-address generator and analysis remains be
   const config = new Function(configText+'return CONFIG;')();
   assert.deepEqual(config.traders,TRADERS);
   assert.deepEqual(config.retiredAddresses,RETIRED_ADDRESSES);
-  const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
-  new Function(script);
+  const scripts=[...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script\s*>/gi)].map(([,code])=>code);
+  assert.ok(scripts.length>0,'Dashboard must contain executable inline scripts');
+  for(const code of scripts) new Function(code);
+  const appScripts=scripts.filter(code=>code.includes('const CONFIG ='));
+  assert.equal(appScripts.length,1,'Dashboard must contain one CONFIG application script');
+  const script=appScripts[0];
   assert.ok(script.includes('const body = sortKey === "analysis" ? analysisPanel(current)'));
   const functions=script.slice(script.indexOf('  function forecastTimelinePanel'),script.indexOf('  let sortKey'));
-  const render = new Function('reports','combinedReport','reportError','esc','CONFIG','user',functions+'return analysisPanel(user);');
+  const render = new Function('reports','combinedReport','reportError','esc','CONFIG','user','location','store',functions+'return analysisPanel(user);');
+  const browserLocation={search:''}, browserStore={get:(_key,fallback)=>fallback};
   const feed = Object.fromEntries(TRADERS.map(({user,name})=>[user,{name,updatedAt:new Date().toISOString(),report:'ADDRESS'}]));
   for(const {user} of TRADERS) {
-    const text=render(feed,{updatedAt:new Date().toISOString(),report:'COMBINED'},false,String,config,user);
+    const text=render(feed,{updatedAt:new Date().toISOString(),report:'COMBINED'},false,String,config,user,browserLocation,browserStore);
     assert.ok(text.indexOf('ADDRESS')<text.indexOf('COMBINED'));
     assert.ok(text.indexOf('COMBINED')<text.indexOf('class="forecast-timeline"'));
     assert.equal((text.match(/class="forecast-timeline"/g)||[]).length,1);
   }
-  const stale=render({[TRADERS[0].user]:feed[TRADERS[0].user]},{report:'OLD_THREE_ADDRESS_SUMMARY'},false,String,config,TRADERS[0].user);
+  const stale=render({[TRADERS[0].user]:feed[TRADERS[0].user]},{report:'OLD_THREE_ADDRESS_SUMMARY'},false,String,config,TRADERS[0].user,browserLocation,browserStore);
   assert.ok(!stale.includes('OLD_THREE_ADDRESS_SUMMARY'));
 });
 
@@ -98,3 +103,4 @@ test('daily generation keeps all six reports, unknown states, new baselines and 
     await fs.rm(resolved,{recursive:true,force:true});
   }
 });
+

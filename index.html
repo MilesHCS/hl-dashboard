@@ -184,6 +184,33 @@
   .forecast-timeline figcaption { margin-top: 8px; font-size: 12px; color: var(--muted); }
   .forecast-timeline .timeline-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
   .forecast-timeline .timeline-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card-2); font-size: 13px; }
+  .analysis-block { margin-top:24px; padding-top:20px; border-top:1px solid var(--line); font-size:16px; line-height:1.65; scroll-margin-top:110px; overflow-wrap:anywhere; }
+  .analysis-block h3 { margin:0 0 10px; font-size:21px; line-height:1.35; }
+  .analysis-block h4 { margin:0 0 10px; font-size:17px; }
+  .analysis-block p { margin:8px 0 14px; }
+  .analysis-meta { font-size:14px; color:var(--text-2); line-height:1.55; }
+  .analysis-alert { margin:0 0 14px; padding:12px 14px; border:1px solid var(--warn); border-radius:12px; color:var(--text); background:var(--card-2); font-size:15px; line-height:1.6; }
+  .analysis-jumps { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 18px; }
+  .analysis-jumps a,.analysis-sources a { display:inline-flex; align-items:center; min-height:44px; padding:8px 12px; border:1px solid var(--line); border-radius:10px; font-size:14px; }
+  .whale-overview-row { border:1px solid var(--line); border-radius:12px; padding:13px; margin:10px 0; background:var(--card-2); }
+  .whale-overview-row>a { display:inline-flex; align-items:center; min-height:32px; font-size:17px; font-weight:700; }
+  .whale-overview-markets { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:10px; }
+  .whale-overview-markets strong,.whale-overview-markets span { display:block; }
+  .whale-overview-markets strong { font-size:16px; font-variant-numeric:tabular-nums; }
+  .analysis-kicker { color:var(--text-2); font-size:14px; margin-bottom:7px; }
+  .gold-lead { font-weight:650; }
+  .gold-quote { display:grid; gap:5px; padding:14px; border:1px solid var(--line); border-left:4px solid var(--warn); border-radius:10px; background:var(--card-2); margin:16px 0; }
+  .gold-quote strong { font-size:20px; }
+  .gold-quote span { font-size:14px; color:var(--text-2); }
+  .gold-levels { display:grid; gap:10px; margin:18px 0; }
+  .gold-levels article { display:grid; grid-template-columns:136px minmax(0,1fr); gap:14px; padding:14px; border:1px solid var(--line); border-radius:12px; }
+  .gold-levels article>strong { color:var(--text); font-size:18px; font-variant-numeric:tabular-nums; }
+  .gold-levels p { margin:5px 0; }
+  .gold-rules { padding:16px; background:var(--card-2); border-radius:12px; margin:18px 0; }
+  .gold-rules ol { margin:0; padding-left:22px; }
+  .gold-rules li { margin:10px 0; }
+  .analysis-sources { display:flex; flex-wrap:wrap; gap:8px; }
+  @media(max-width:420px) { .gold-levels article { grid-template-columns:1fr; gap:5px; } .whale-overview-markets { gap:7px; } .whale-overview-markets strong { font-size:15px; } }
 </style>
 </head>
 <body>
@@ -593,7 +620,7 @@ const CONFIG = {
   let data = null, lastOk = 0, lastErr = "", timer = null, loading = false;
   let period = store.get("hl.period", "day");
   let metric = store.get("hl.metric", "accountValueHistory");
-  let reports = null, reportError = false, combinedReport = null;
+  let reports = null, reportError = false, combinedReport = null, lastReportLoad = 0;
   async function loadReports() {
     try {
       const response = await fetch("./analysis/latest.json", {cache:"no-store"});
@@ -605,7 +632,8 @@ const CONFIG = {
       } catch { combinedReport = null; }
       reportError = false;
     } catch { reportError = true; }
-    if (data && sortKey === "analysis") render();
+    lastReportLoad = Date.now();
+    if (sortKey === "analysis") render();
   }
   function forecastTimelinePanel() {
     const assets = "./analysis/assets/forecast-timeline-2026-11-18";
@@ -630,13 +658,63 @@ const CONFIG = {
       </details>
     </section>`;
   }
+  function analysisFreshness(entry) {
+    const ms = Date.parse(entry?.updatedAt);
+    if (!Number.isFinite(ms)) return '<p class="analysis-alert">資料時間未知，不能視為即時持倉。</p>';
+    const age = Date.now() - ms;
+    return age > 36 * 3600000 ? '<p class="analysis-alert">這份日報已超過36小時未更新。以下為歷史快照，不能推論近日沒有調倉。</p>' : '';
+  }
+  function whaleOverviewPanel() {
+    const labels = ['BTC', 'ETH', 'GOLD'];
+    const keys = ['BTC', 'ETH', 'xyz:GOLD'];
+    const size = value => Math.abs(value).toLocaleString('en-US', {maximumFractionDigits: 2});
+    const rows = CONFIG.traders.map(trader => {
+      const entry = reports?.[trader.user];
+      const stamp = Number.isFinite(Date.parse(entry?.updatedAt)) ? new Date(entry.updatedAt).toLocaleString('zh-TW', {timeZone:'Asia/Taipei',hour12:false}) : '時間未知';
+      const cells = keys.map((key, i) => {
+        const quantity = entry?.quantities?.[i];
+        const valid = entry?.marketStatus?.[key]?.ok === true && Number.isFinite(quantity);
+        if (!valid) return '<div><span class="analysis-meta">'+labels[i]+'</span><strong>未知</strong><span class="analysis-meta">缺有效市場快照</span></div>';
+        const position = quantity === 0 ? '無倉' : (quantity > 0 ? '多 ' : '空 ') + size(quantity);
+        const prior = entry?.previousQuantities?.[i];
+        let change = '建立基準';
+        if (Number.isFinite(prior) && Number.isFinite(Date.parse(entry?.from))) {
+          change = quantity === prior ? '持平' : quantity === 0 ? '平倉' : prior === 0 ? '新開倉' :
+            Math.sign(prior) !== Math.sign(quantity) ? '反手' :
+            (Math.abs(quantity) > Math.abs(prior) ? '加倉 ' : '減倉 ') + Math.abs((Math.abs(quantity) / Math.abs(prior) - 1) * 100).toFixed(1) + '%';
+        }
+        return '<div><span class="analysis-meta">'+labels[i]+'</span><strong>'+esc(position)+'</strong><span class="analysis-meta">'+esc(change)+'</span></div>';
+      }).join('');
+      return '<article class="whale-overview-row"><a href="?tab=analysis&amp;user='+trader.user+'#address-analysis">'+esc(trader.name)+'</a><div class="analysis-meta">'+esc(stamp)+' 台灣時間</div><div class="whale-overview-markets">'+cells+'</div></article>';
+    }).join('');
+    return '<section class="analysis-block" id="whale-overview" aria-label="六地址持倉總覽"><h3>六地址持倉總覽</h3><p class="analysis-meta">BTC、ETH與GOLD分別追蹤；點名稱閱讀該地址分析。加減倉比較各地址日報的實際起訖時間，數量採四捨五入。</p>'+rows+'<p class="analysis-meta">回補空單不等於翻多。未知不是無倉；三商品無倉也不代表全帳戶沒有其他曝險。</p></section>';
+  }
+  function goldTrendPanel() {
+    return '<section class="analysis-block gold-trend" id="gold-trend" aria-label="黃金壓力與趨勢確認">'+
+      '<div class="analysis-kicker">黃金研究 · 2026/12/03版本</div><h3>黃金壓力與趨勢確認</h3>'+
+      '<p class="gold-lead">先驗證3,710能否守住；波段轉多主要看4,050附近。</p>'+
+      '<div class="gold-quote"><strong>現貨參考 $3,716.50</strong><span>Kitco買價 · 12/3 18:24台灣時間</span><span>固定研究快照，非即時報價。當時盤中越過首關，尚未驗證收盤站穩。</span></div>'+
+      '<p>以下為XAU/USD現貨金，單位美元／盎司。壓力區依世界黃金協會11/30報告，均線數據主要截至11/27，會隨行情移動。</p>'+
+      '<div class="gold-levels">'+
+        '<article><strong>3,690–3,710</strong><div><b>短線築底關卡</b><p>前高與短期均線區；突破後先看能否回測守住。</p><span class="analysis-meta">盤中越過；日線確認待核對</span></div></article>'+
+        '<article><strong>3,787–3,870</strong><div><b>反彈延伸壓力</b><p>若第一關站穩，觀察這一帶賣壓能否消化。</p><span class="analysis-meta">尚需後續行情驗證</span></div></article>'+
+        '<article><strong>3,943–4,045</strong><div><b>波段修復主要關卡</b><p>原頸線及55日均線附近；取整以4,050作觀察線。</p><span class="analysis-meta">需週線收盤與回測確認</span></div></article>'+
+        '<article><strong>約4,370</strong><div><b>較長期修復參考</b><p>報告中的200日均線約4,373；收復後仍要觀察均線止跌及高低點墊高。</p><span class="analysis-meta">均線值會移動，非固定目標價</span></div></article>'+
+      '</div><div class="gold-rules"><h4>我會怎麼定義「站穩」</h4><ol>'+
+        '<li><b>短線轉強：</b>日線連續2–3天收在3,710上方，之後回測3,690–3,710能守住。</li>'+
+        '<li><b>波段偏多：</b>週線收在約4,050上方，後續回測突破區守住，且日線高低點墊高、20日與55日均線止跌轉升。</li>'+
+        '<li><b>失效觀察：</b>若持續失守3,500且無法收回，重新評估築底假說；美元與美債實質殖利率若續升，降低對突破的信心。</li>'+
+      '</ol><p class="analysis-meta">以上是助理提出的候選驗證規則，不是已通過的訊號，也沒有單一價位能保證多頭成立。</p></div>'+
+      '<p class="analysis-meta">大佬持倉來自Hyperliquid永續。xyz:GOLD、COMEX期貨與現貨金報價可能不同，現貨門檻不能直接判定大佬操作正確或原影片命中。</p>'+
+      '<div class="analysis-sources"><a href="https://www.kitco.com/charts/gold" target="_blank" rel="noopener noreferrer">Kitco現貨報價</a><a href="https://www.gold.org/download/file/21448/WMM_30_Nov_2026_Dollar-done-for_now.pdf" target="_blank" rel="noopener noreferrer">WGC報告（第6、15頁）</a></div></section>';
+  }
   function analysisPanel(user) {
     const timeline = forecastTimelinePanel();
     const entry = reports?.[user.toLowerCase()];
-    if (!entry) return '<div class="empty">'+(reportError?'分析載入失敗，請重新整理。':reports?'此地址尚無日報，新名單等待雲端分析完成。':'分析載入中…')+'</div>'+timeline;
+    if (!entry) return '<div class="empty">'+(reportError?'分析載入失敗，請重新整理。':reports?'此地址尚無日報，新名單等待雲端分析完成。':'分析載入中…')+'</div>'+whaleOverviewPanel()+goldTrendPanel()+timeline;
     const time = new Date(entry.updatedAt).toLocaleString("zh-TW",{timeZone:"Asia/Taipei",hour12:false});
     const combined = combinedReport?.report && CONFIG.traders.every(trader => reports?.[trader.user]) ? '<hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><strong>六個地址綜合結論</strong><div class="small muted">'+esc(new Date(combinedReport.updatedAt).toLocaleString("zh-TW",{timeZone:"Asia/Taipei",hour12:false}))+' 台灣時間</div><div style="white-space:pre-line;line-height:1.65;margin-top:8px">'+esc(combinedReport.report)+'</div>' : '';
-    return '<a href="#forecast-outlook" style="display:inline-flex;align-items:center;min-height:44px;margin-bottom:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px">查看影片 × 助理預測時間軸 ↓</a><div class="small muted">'+esc(entry.name)+' · '+esc(time)+' 台灣時間'+(reportError?' · 顯示上次資料':'')+'</div><div style="white-space:pre-line;line-height:1.65;margin-top:8px">'+esc(entry.report)+'</div>'+combined+timeline;
+    return '<nav class="analysis-jumps" aria-label="分析頁快速閱讀"><a href="#whale-overview">六地址總覽</a><a href="#gold-trend">黃金壓力與站穩條件</a><a href="#forecast-outlook">預測時間軸</a></nav><div id="address-analysis" style="scroll-margin-top:110px">'+analysisFreshness(entry)+'<div class="analysis-meta">'+esc(entry.name)+' · '+esc(time)+' 台灣時間</div><div style="white-space:pre-line;line-height:1.65;margin-top:8px">'+esc(entry.report)+'</div></div>'+whaleOverviewPanel()+combined+goldTrendPanel()+timeline;
   }
   const requestedView = new URLSearchParams(location.search).get("tab");
   let sortKey = ["value", "pnl", "coin", "ops", "analysis"].includes(requestedView) ? requestedView : store.get("hl.sort", "value");
@@ -960,6 +1038,7 @@ const CONFIG = {
       render();
     } catch (e) {
       lastErr = e.message || String(e);
+      if (!data && sortKey === "analysis") render();
     } finally {
       loading = false;
       $("#refreshBtn").classList.remove("spin");
@@ -970,7 +1049,10 @@ const CONFIG = {
   function schedule() {
     clearTimeout(timer);
     timer = setTimeout(async () => {
-      if (document.visibilityState === "visible") await refresh();
+      if (document.visibilityState === "visible") {
+        if (sortKey === "analysis" && Date.now() - lastReportLoad > 120000) await loadReports();
+        await refresh();
+      }
       schedule();
     }, REFRESH_MS);
   }
@@ -1003,7 +1085,16 @@ const CONFIG = {
 
   function render() {
     const d = data;
-    if (!d) return;
+    if (!d) {
+      if (sortKey === "analysis") {
+        const trader = CONFIG.traders.find(item => item.user === current);
+        $("#name").textContent = trader?.name || shortAddr(current);
+        $("#sub").textContent = "Hyperliquid 雲端分析";
+        $("#hyperbot").href = "https://www.hyperbot.network/trader/" + current;
+        $("#content").innerHTML = '<section class="card"><div class="card-head"><h2>地址分析</h2></div><p class="analysis-meta">即時帳戶資料尚未連線；以下日報使用各自標示的雲端快照。</p>'+analysisPanel(current)+'</section>';
+      }
+      return;
+    }
     const positions = d.positions || [];
     const av = num(d.accountValue);
     let upnl = 0, ntl = 0, longN = 0, shortN = 0, margin = 0;
@@ -1262,7 +1353,7 @@ const CONFIG = {
   document.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
-    if (b.id === "refreshBtn") return refresh();
+    if (b.id === "refreshBtn") { if (sortKey === "analysis") loadReports(); return refresh(); }
     if (b.dataset.metric) { metric = b.dataset.metric; store.set("hl.metric", metric); return render(); }
     if (b.dataset.period) { period = b.dataset.period; store.set("hl.period", period); return render(); }
     if (b.dataset.sort) {
@@ -1277,6 +1368,7 @@ const CONFIG = {
       try { history.replaceState(null, "", "?user=" + current); } catch {}
       renderChips();
       $("#content").innerHTML = `<div class="skeleton">載入中…</div>`;
+      if (sortKey === "analysis") render();
       return refresh();
     }
   });
@@ -1297,4 +1389,5 @@ const CONFIG = {
 </script>
 </body>
 </html>
+
 

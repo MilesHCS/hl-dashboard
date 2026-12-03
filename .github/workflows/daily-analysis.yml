@@ -4,8 +4,11 @@ on:
     - cron: '0 1 * * *'
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/daily-analysis.yml'
+      - 'index.html'
+      - 'scripts/**'
 concurrency:
   group: daily-whale-dashboard
   cancel-in-progress: false
@@ -59,3 +62,4 @@ jobs:
       - uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+
