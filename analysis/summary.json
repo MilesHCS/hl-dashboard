@@ -1,47 +1,47 @@
 {
   "name": "6個地址綜合結論",
-  "updatedAt": "2026-12-18T06:24:32.708Z",
-  "from": "2026-12-17T07:00:21.268Z",
-  "report": "本期6地址三市場比較；各址依自身有效基準，首期先建基準。\n\n黃金大佬：BTC維持無倉；ETH維持無倉；黃金增加空單3.6%。\n\n大佬1：BTC空單數量持平；ETH空單數量持平；黃金維持無倉。\n\n大佬2：BTC增加空單不到1%；ETH增加空單4.8%；黃金增加空單134.2%。\n\n大佬3：BTC維持無倉；ETH維持無倉；黃金維持無倉。\n\n大佬4：BTC減少空單4.8%；ETH減少空單7.2%；黃金減少多單47%。\n\n大佬5：BTC增加多單484.3%；ETH減少空單67.1%；黃金增加多單7.1%。\n\n目前方向分布：BTC多1／空3／無倉2；ETH多0／空4／無倉2；黃金多2／空2／無倉2。\n\n下一期重點：多頭看回落留倉，空頭看反彈加空或連續回補；無倉看重開方向。新增數量能否保留，比單次成交更重要。\n\n範圍：僅可見地址與市場；回補不等於翻多，缺資料不當零變化，HYPE配對不代表整體避險。比較時段見個別日報。\n\n週期位階：BTC日收盤約44,877美元，今年-48.7%；距本輪最高收盤-64%，目前最深回撤-65.7%。\n\n資料日距高點約437天，歷史三輪到低點約364–406天。時間相似不等於已見底；本輪低點仍暫定，最終跌幅未定。\n\n底部候選規則（50／200週線約72,186美元／68,585美元，隨週更新）：連續兩週站穩200週線【未通過】；連續兩週站穩50週線且均線不再下降【未通過】；BTC ETF近5與20個完整交易日均淨流入【資料不足】。確認資料未齊。規則未經完整回測或機率校準，全部通過也不保證見底。\n\nBTC ETF（The Block已涵蓋13檔，非全體）：近5／20完整交易日淨流出10.6億美元／淨流出52.5億美元。較新日期未報齊，未當成零流量。ETH ETF：近5／20完整交易日淨流出2,840萬美元／淨流出9.9億美元。較新日期未報齊，未當成零流量。\n\nBTC近5完整交易日：主要淨申購BTC、主要淨贖回FBTC。ETH近5完整交易日：主要淨申購ETHA、主要淨贖回FETH。\n\n大戶本期方向（快照截至12/18 14:24台灣時間）：\n黃金大佬：BTC空倉持平；ETH空倉持平；GOLD空單加倉3.6%。\n大佬1：BTC空持平；ETH空持平；GOLD空倉持平。\n大佬2：BTC空單加倉<0.1%；ETH空單加倉4.8%；GOLD空單加倉134.2%。\n大佬3：BTC空倉持平；ETH空倉持平；GOLD空倉持平。\n大佬4：BTC空單回補4.8%；ETH空單回補7.2%；GOLD多單減倉47%。\n大佬5：BTC多單加倉484.3%；ETH空單回補67.1%；GOLD多單加倉7.1%。\n\n市場對照（6地址）：\nBTC：多1／空3／空倉2；多加1、空加1、空回補1、持平3，多空分歧，調倉方向分歧。\nETH：多0／空4／空倉2；空加1、空回補2、持平3，調倉方向分歧。\nGOLD：多2／空2／空倉2；多加1、多減1、空加2、持平2，多空分歧，調倉方向分歧。\n\n交叉判讀：6地址BTC持倉多空並存且調倉有增有減，沒有一致方向；已報ETF5／20日流出，長週線修復條件未過。多單加倉與空單回補需分開解讀。僅對照已報／舊窗口，不能判斷今日機構方向。資料日期不同，不推因果，仍需後續驗證。\n\n下一期驗證：看週收盤能否站穩均線、ETF能否持續轉流入，並觀察大戶是否保留新方向。若日收盤跌破暫定低點（2026-12-05，42,835美元）、再失守均線或ETF持續流出，修復推論需下修。\n\n資料時間：BTC價格 2026-12-17（已更新）；BTC ETF 2026-12-16（已更新）；ETH ETF 2026-12-16（已更新）。週線截至2026-12-13。\n\n範圍：大戶只按帶正負號數量判斷；回補不等於翻多，其他帳戶或現貨可能對沖。ETF淨申贖僅代表一項機構通道，含套利需求，亦未涵蓋企業、黃金基金等全部機構；6地址不代表全市場。\n\n六個地址策略資料已增量更新，近30天覆蓋完整。 本次 2 次SQL。\n\n影片預測節點參考。參考價截至2026/12/18 14:24（台灣）。\n\n近期沒有可核對的黃金價位節點。\n\n黃金時間節點：黃金低點後上行至2027年2月（窗口進行中）；黃金2027年2月後回落至5月（尚未到期）。粗窗口不作二元勝負判定。\n\nBTC時間節點：BTC偏弱至12月初／候選低點（窗口結束，待同口徑核對）；BTC候選低點後反彈至2027年2月（窗口進行中）。粗窗口不作二元勝負判定。\n\nETH：影片沒有獨立預測節點。價格是Hyperliquid永續中間價，黃金不是影片GC期貨口徑；缺少原市場完整日內高低，不能證明曾／未觸價。預測不是底部確認。",
+  "updatedAt": "2026-12-19T06:01:56.437Z",
+  "from": "2026-12-18T06:24:32.708Z",
+  "report": "本期6地址三市場比較；各址依自身有效基準，首期先建基準。\n\n黃金大佬：BTC維持無倉；ETH維持無倉；黃金減少空單不到1%。\n\n大佬1：BTC空單數量持平；ETH空單數量持平；黃金維持無倉。\n\n大佬2：BTC減少空單不到1%；ETH增加空單不到1%；黃金空單數量持平。\n\n大佬3：BTC維持無倉；ETH維持無倉；黃金維持無倉。\n\n大佬4：BTC增加空單2.3%；ETH減少空單10.8%；黃金增加多單16.9%。\n\n大佬5：BTC多轉空；ETH增加空單455.1%；黃金增加多單2.6%。\n\n目前方向分布：BTC多0／空4／無倉2；ETH多0／空4／無倉2；黃金多2／空2／無倉2。\n\n下一期重點：多頭看回落留倉，空頭看反彈加空或連續回補；無倉看重開方向。新增數量能否保留，比單次成交更重要。\n\n範圍：僅可見地址與市場；回補不等於翻多，缺資料不當零變化，HYPE配對不代表整體避險。比較時段見個別日報。\n\n週期位階：BTC日收盤約45,730美元，今年-47.7%；距本輪最高收盤-63.4%，目前最深回撤-65.7%。\n\n資料日距高點約438天，歷史三輪到低點約364–406天。時間相似不等於已見底；本輪低點仍暫定，最終跌幅未定。\n\n底部候選規則（50／200週線約72,186美元／68,585美元，隨週更新）：連續兩週站穩200週線【未通過】；連續兩週站穩50週線且均線不再下降【未通過】；BTC ETF近5與20個完整交易日均淨流入【資料不足】。確認資料未齊。規則未經完整回測或機率校準，全部通過也不保證見底。\n\nBTC ETF（The Block已涵蓋13檔，非全體）：近5／20完整交易日淨流出11.1億美元／淨流出50.3億美元。較新日期未報齊，未當成零流量。ETH ETF：近5／20完整交易日淨流入170萬美元／淨流出9億美元。較新日期未報齊，未當成零流量。\n\nBTC近5完整交易日：主要淨申購BTC、主要淨贖回IBIT。ETH近5完整交易日：主要淨申購ETHA、主要淨贖回FETH。\n\n大戶本期方向（快照截至12/19 14:01台灣時間）：\n黃金大佬：BTC空倉持平；ETH空倉持平；GOLD空單回補0.4%。\n大佬1：BTC空持平；ETH空持平；GOLD空倉持平。\n大佬2：BTC空單回補<0.1%；ETH空單加倉0.2%；GOLD空持平。\n大佬3：BTC空倉持平；ETH空倉持平；GOLD空倉持平。\n大佬4：BTC空單加倉2.3%；ETH空單回補10.8%；GOLD多單加倉16.9%。\n大佬5：BTC多轉空；ETH空單加倉455.1%；GOLD多單加倉2.6%。\n\n市場對照（6地址）：\nBTC：多0／空4／空倉2；空加1、空回補1、多轉空1、持平3，調倉方向分歧。\nETH：多0／空4／空倉2；空加2、空回補1、持平3，調倉方向分歧。\nGOLD：多2／空2／空倉2；多加2、空回補1、持平3，多空分歧。\n\n交叉判讀：6地址BTC調倉有增有減，沒有一致方向；已報ETF5／20日流出，長週線修復條件未過。多單加倉與空單回補需分開解讀。僅對照已報／舊窗口，不能判斷今日機構方向。資料日期不同，不推因果，仍需後續驗證。\n\n下一期驗證：看週收盤能否站穩均線、ETF能否持續轉流入，並觀察大戶是否保留新方向。若日收盤跌破暫定低點（2026-12-05，42,835美元）、再失守均線或ETF持續流出，修復推論需下修。\n\n資料時間：BTC價格 2026-12-18（已更新）；BTC ETF 2026-12-17（已更新）；ETH ETF 2026-12-17（已更新）。週線截至2026-12-13。\n\n範圍：大戶只按帶正負號數量判斷；回補不等於翻多，其他帳戶或現貨可能對沖。ETF淨申贖僅代表一項機構通道，含套利需求，亦未涵蓋企業、黃金基金等全部機構；6地址不代表全市場。\n\n六個地址策略資料已增量更新，近30天覆蓋完整。 本次 2 次SQL。\n\n影片預測節點參考。參考價截至2026/12/19 14:01（台灣）。\n\n近期沒有可核對的黃金價位節點。\n\n黃金時間節點：黃金低點後上行至2027年2月（窗口進行中）；黃金2027年2月後回落至5月（尚未到期）。粗窗口不作二元勝負判定。\n\nBTC時間節點：BTC偏弱至12月初／候選低點（窗口結束，待同口徑核對）；BTC候選低點後反彈至2027年2月（窗口進行中）。粗窗口不作二元勝負判定。\n\nETH：影片沒有獨立預測節點。價格是Hyperliquid永續中間價，黃金不是影片GC期貨口徑；缺少原市場完整日內高低，不能證明曾／未觸價。預測不是底部確認。",
   "marketContext": {
-    "generatedAt": "2026-12-18T06:24:28.517Z",
+    "generatedAt": "2026-12-19T06:01:51.580Z",
     "sources": {
       "prices": {
         "status": "updated",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "ageDays": 1,
         "stale": false,
-        "fetchedAt": "2026-12-18T06:24:28.517Z",
-        "checkedAt": "2026-12-18T06:24:28.517Z",
-        "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2026-12-09&end_time=2026-12-18&page_size=10000"
-      },
-      "ethEtf": {
-        "status": "updated",
-        "asOf": "2026-12-16",
-        "ageDays": 2,
-        "stale": false,
-        "fetchedAt": "2026-12-18T06:24:28.517Z",
-        "checkedAt": "2026-12-18T06:24:28.517Z",
-        "url": "https://data.tbstat.com/dashboard/markets_structuredproducts_ethspotetfflows_daily_other.json",
-        "provider": "The Block",
-        "primaryError": "HTTP 403"
+        "fetchedAt": "2026-12-19T06:01:51.580Z",
+        "checkedAt": "2026-12-19T06:01:51.580Z",
+        "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2026-12-10&end_time=2026-12-19&page_size=10000"
       },
       "btcEtf": {
         "status": "updated",
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "ageDays": 2,
         "stale": false,
-        "fetchedAt": "2026-12-18T06:24:28.517Z",
-        "checkedAt": "2026-12-18T06:24:28.517Z",
+        "fetchedAt": "2026-12-19T06:01:51.580Z",
+        "checkedAt": "2026-12-19T06:01:51.580Z",
         "url": "https://data.tbstat.com/dashboard/markets_structuredproducts_btcspotetfflows_daily_other.json",
+        "provider": "The Block",
+        "primaryError": "HTTP 403"
+      },
+      "ethEtf": {
+        "status": "updated",
+        "asOf": "2026-12-17",
+        "ageDays": 2,
+        "stale": false,
+        "fetchedAt": "2026-12-19T06:01:51.580Z",
+        "checkedAt": "2026-12-19T06:01:51.580Z",
+        "url": "https://data.tbstat.com/dashboard/markets_structuredproducts_ethspotetfflows_daily_other.json",
         "provider": "The Block",
         "primaryError": "HTTP 403"
       }
     },
     "btc": {
-      "asOf": "2026-12-17",
-      "priceUsd": 44877.3135677966,
-      "yearReturnPct": -48.7215914282757,
+      "asOf": "2026-12-18",
+      "priceUsd": 45730.2537749211,
+      "yearReturnPct": -47.74699172631033,
       "peak": {
         "date": "2025-10-06",
         "price": 124824.453666861
@@ -50,10 +50,10 @@
         "date": "2026-12-05",
         "price": 42835.4427263764
       },
-      "drawdownPct": -64.04765873234433,
+      "drawdownPct": -63.364346943613505,
       "maxDrawdownPct": -65.68345266649578,
-      "daysSincePeak": 437,
-      "calendarDaysSincePeak": 438,
+      "daysSincePeak": 438,
+      "calendarDaysSincePeak": 439,
       "daysToLow": 425,
       "weeklyAsOf": "2026-12-13",
       "ma50WeekUsd": 72186.4482017032,
@@ -246,20 +246,16 @@
     },
     "etf": {
       "BTC": {
-        "asOf": "2026-12-16",
-        "dayNetUsd": -281600000,
-        "fiveSessionNetUsd": -1059600000,
-        "twentySessionNetUsd": -5250500000,
+        "asOf": "2026-12-17",
+        "dayNetUsd": -89400000,
+        "fiveSessionNetUsd": -1108000000,
+        "twentySessionNetUsd": -5033400000,
         "fiveSessionMissingDates": [],
         "twentySessionMissingDates": [],
-        "fiveSessionFrom": "2026-12-10",
-        "twentySessionFrom": "2026-11-18",
+        "fiveSessionFrom": "2026-12-11",
+        "twentySessionFrom": "2026-11-19",
         "sessionCount": 160,
         "last20": [
-          {
-            "date": "2026-11-18",
-            "totalUsd": -306500000
-          },
           {
             "date": "2026-11-19",
             "totalUsd": -582300000
@@ -335,10 +331,14 @@
           {
             "date": "2026-12-16",
             "totalUsd": -281600000
+          },
+          {
+            "date": "2026-12-17",
+            "totalUsd": -89400000
           }
         ],
         "pendingDates": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "latestPending": true,
         "provider": "The Block",
@@ -349,52 +349,44 @@
         ],
         "unknownFunds": [],
         "fundCoverageIncomplete": true,
-        "expectedAsOf": "2026-12-17",
+        "expectedAsOf": "2026-12-18",
         "topBuyers5": [
           {
             "fund": "BTC",
-            "netUsd": 37200000
+            "netUsd": 84200000
           },
           {
-            "fund": "EZBC",
-            "netUsd": 5500000
-          },
-          {
-            "fund": "BRRR",
-            "netUsd": 4700000
+            "fund": "HODL",
+            "netUsd": 1300000
           }
         ],
         "topSellers5": [
           {
-            "fund": "FBTC",
-            "netUsd": -527300000
+            "fund": "IBIT",
+            "netUsd": -527600000
           },
           {
-            "fund": "IBIT",
-            "netUsd": -450400000
+            "fund": "FBTC",
+            "netUsd": -519100000
           },
           {
             "fund": "GBTC",
-            "netUsd": -102200000
+            "netUsd": -133000000
           }
         ],
         "scope": "Published provider fund universe, US-listed spot ETF net creations/redemptions; not all institutional trading and not fund-manager own-account bets"
       },
       "ETH": {
-        "asOf": "2026-12-16",
-        "dayNetUsd": -12000000,
-        "fiveSessionNetUsd": -28400000,
-        "twentySessionNetUsd": -986100000,
+        "asOf": "2026-12-17",
+        "dayNetUsd": 49200000,
+        "fiveSessionNetUsd": 1700000,
+        "twentySessionNetUsd": -897100000,
         "fiveSessionMissingDates": [],
         "twentySessionMissingDates": [],
-        "fiveSessionFrom": "2026-12-10",
-        "twentySessionFrom": "2026-11-18",
-        "sessionCount": 100,
+        "fiveSessionFrom": "2026-12-11",
+        "twentySessionFrom": "2026-11-19",
+        "sessionCount": 101,
         "last20": [
-          {
-            "date": "2026-11-18",
-            "totalUsd": -39800000
-          },
           {
             "date": "2026-11-19",
             "totalUsd": -131200000
@@ -470,10 +462,14 @@
           {
             "date": "2026-12-16",
             "totalUsd": -12000000
+          },
+          {
+            "date": "2026-12-17",
+            "totalUsd": 49200000
           }
         ],
         "pendingDates": [
-          "2026-12-17"
+          "2026-12-18"
         ],
         "latestPending": true,
         "provider": "The Block",
@@ -482,25 +478,29 @@
         "missingFunds": [],
         "unknownFunds": [],
         "fundCoverageIncomplete": false,
-        "expectedAsOf": "2026-12-17",
+        "expectedAsOf": "2026-12-18",
         "topBuyers5": [
           {
             "fund": "ETHA",
-            "netUsd": 143300000
+            "netUsd": 105400000
+          },
+          {
+            "fund": "MSSE",
+            "netUsd": 600000
           }
         ],
         "topSellers5": [
           {
             "fund": "FETH",
-            "netUsd": -103600000
+            "netUsd": -55200000
           },
           {
             "fund": "ETHE",
-            "netUsd": -32900000
+            "netUsd": -20300000
           },
           {
             "fund": "ETH",
-            "netUsd": -21400000
+            "netUsd": -17800000
           }
         ],
         "scope": "Published provider fund universe, US-listed spot ETF net creations/redemptions; not all institutional trading and not fund-manager own-account bets"
@@ -509,7 +509,7 @@
   },
   "bottomConfirmation": {
     "phase": "確認資料未齊",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "weeklyAsOf": "2026-12-13",
     "rules": [
       {
@@ -530,7 +530,7 @@
         "id": "btcEtf",
         "label": "BTC ETF近5與20個完整交易日均淨流入",
         "status": "insufficient",
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "reason": "交易日窗口仍有缺報，暫不確認。"
       }
     ],
@@ -550,8 +550,8 @@
       {
         "address": "0x46921f6961bdb411b756c9712f6bdb58fbd9164f",
         "name": "黃金大佬",
-        "asOf": "2026-12-18T06:24:32.708Z",
-        "from": "2026-12-17T07:00:21.268Z",
+        "asOf": "2026-12-19T06:01:56.437Z",
+        "from": "2026-12-18T06:24:32.708Z",
         "markets": {
           "BTC": {
             "before": 0,
@@ -570,21 +570,21 @@
             "text": "空倉持平"
           },
           "xyz:GOLD": {
-            "before": -4745.2785,
-            "after": -4918.1042,
-            "action": "add_short",
+            "before": -4918.1042,
+            "after": -4897.242,
+            "action": "cover_short",
             "direction": "short",
-            "delta": -172.82569999999942,
-            "remainingFraction": 1.0364205599313083,
-            "text": "空單加倉3.6%"
+            "delta": 20.862199999999575,
+            "remainingFraction": 0.9957580809288262,
+            "text": "空單回補0.4%"
           }
         }
       },
       {
         "address": "0x45d26f28196d226497130c4bac709d808fed4029",
         "name": "大佬1",
-        "asOf": "2026-12-18T06:24:33.209Z",
-        "from": "2026-12-17T07:00:21.835Z",
+        "asOf": "2026-12-19T06:01:56.820Z",
+        "from": "2026-12-18T06:24:33.209Z",
         "markets": {
           "BTC": {
             "before": -400,
@@ -615,43 +615,42 @@
       {
         "address": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
         "name": "大佬2",
-        "asOf": "2026-12-18T06:24:34.099Z",
-        "from": "2026-12-17T07:00:22.689Z",
+        "asOf": "2026-12-19T06:01:57.389Z",
+        "from": "2026-12-18T06:24:34.099Z",
         "markets": {
           "BTC": {
-            "before": -934.01963,
-            "after": -934.63023,
-            "action": "add_short",
+            "before": -934.63023,
+            "after": -934.12437,
+            "action": "cover_short",
             "direction": "short",
-            "delta": -0.6105999999999767,
-            "remainingFraction": 1.0006537335837362,
-            "text": "空單加倉<0.1%"
+            "delta": 0.5058599999999842,
+            "remainingFraction": 0.9994587592143259,
+            "text": "空單回補<0.1%"
           },
           "ETH": {
-            "before": -33637.7545,
-            "after": -35245.9515,
+            "before": -35245.9515,
+            "after": -35333.1109,
             "action": "add_short",
             "direction": "short",
-            "delta": -1608.1970000000001,
-            "remainingFraction": 1.047809285248217,
-            "text": "空單加倉4.8%"
+            "delta": -87.15939999999682,
+            "remainingFraction": 1.0024728911063727,
+            "text": "空單加倉0.2%"
           },
           "xyz:GOLD": {
-            "before": -2.9803,
+            "before": -6.9803,
             "after": -6.9803,
-            "action": "add_short",
+            "action": "unchanged",
             "direction": "short",
-            "delta": -3.9999999999999996,
-            "remainingFraction": 2.3421467637486155,
-            "text": "空單加倉134.2%"
+            "delta": 0,
+            "text": "空持平"
           }
         }
       },
       {
         "address": "0x082e843a431aef031264dc232693dd710aedca88",
         "name": "大佬3",
-        "asOf": "2026-12-18T06:24:34.648Z",
-        "from": "2026-12-17T07:00:23.201Z",
+        "asOf": "2026-12-19T06:01:57.755Z",
+        "from": "2026-12-18T06:24:34.648Z",
         "markets": {
           "BTC": {
             "before": 0,
@@ -682,70 +681,69 @@
       {
         "address": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
         "name": "大佬4",
-        "asOf": "2026-12-18T06:24:35.157Z",
-        "from": "2026-12-17T07:00:23.714Z",
+        "asOf": "2026-12-19T06:01:58.097Z",
+        "from": "2026-12-18T06:24:35.157Z",
         "markets": {
           "BTC": {
-            "before": -1321.72992,
-            "after": -1258.7219,
-            "action": "cover_short",
+            "before": -1258.7219,
+            "after": -1288.03058,
+            "action": "add_short",
             "direction": "short",
-            "delta": 63.00801999999999,
-            "remainingFraction": 0.9523291263619121,
-            "text": "空單回補4.8%"
+            "delta": -29.308680000000095,
+            "remainingFraction": 1.0232844761023068,
+            "text": "空單加倉2.3%"
           },
           "ETH": {
-            "before": -12667.1412,
-            "after": -11760.1574,
+            "before": -11760.1574,
+            "after": -10486.5616,
             "action": "cover_short",
             "direction": "short",
-            "delta": 906.9838,
-            "remainingFraction": 0.9283986982003485,
-            "text": "空單回補7.2%"
+            "delta": 1273.5957999999991,
+            "remainingFraction": 0.8917024869071907,
+            "text": "空單回補10.8%"
           },
           "xyz:GOLD": {
-            "before": 590.3743,
-            "after": 313.1931,
-            "action": "reduce_long",
+            "before": 313.1931,
+            "after": 366.2295,
+            "action": "add_long",
             "direction": "long",
-            "delta": -277.18119999999993,
-            "remainingFraction": 0.5304992104161717,
-            "text": "多單減倉47%"
+            "delta": 53.03639999999996,
+            "remainingFraction": 1.169340895441183,
+            "text": "多單加倉16.9%"
           }
         }
       },
       {
         "address": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
         "name": "大佬5",
-        "asOf": "2026-12-18T06:24:35.848Z",
-        "from": "2026-12-17T07:00:24.341Z",
+        "asOf": "2026-12-19T06:01:58.557Z",
+        "from": "2026-12-18T06:24:35.848Z",
         "markets": {
           "BTC": {
-            "before": 17.14366,
-            "after": 100.17578,
-            "action": "add_long",
-            "direction": "long",
-            "delta": 83.03212,
-            "remainingFraction": 5.843313504817524,
-            "text": "多單加倉484.3%"
+            "before": 100.17578,
+            "after": -277.0593,
+            "action": "reverse_short",
+            "direction": "short",
+            "delta": -377.23508000000004,
+            "text": "多轉空"
           },
           "ETH": {
-            "before": -12717.3216,
-            "after": -4186.3334,
-            "action": "cover_short",
+            "before": -4186.3334,
+            "after": -23237.157,
+            "action": "add_short",
             "direction": "short",
-            "delta": 8530.9882,
-            "remainingFraction": 0.3291835758875517,
-            "text": "空單回補67.1%"
+            "delta": -19050.8236,
+            "remainingFraction": 5.550718201278474,
+            "text": "空單加倉455.1%"
           },
           "xyz:GOLD": {
-            "before": 33.9831,
-            "after": 36.4006,
+            "before": 36.4006,
+            "after": 37.3612,
             "action": "add_long",
             "direction": "long",
-            "delta": 2.417499999999997,
-            "remainingFraction": 1.0711383010967215,
-            "text": "多單加倉7.1%"
+            "delta": 0.9605999999999995,
+            "remainingFraction": 1.0263896748954688,
+            "text": "多單加倉2.6%"
           }
         }
       }
@@ -754,26 +752,26 @@
       "BTC": {
         "market": "BTC",
         "counts": {
-          "long": 1,
-          "short": 3,
+          "long": 0,
+          "short": 4,
           "flat": 2,
           "unknown": 0
         },
         "actionCounts": {
           "unchanged": 3,
-          "add_short": 1,
           "cover_short": 1,
-          "add_long": 1
+          "add_short": 1,
+          "reverse_short": 1
         },
         "comparedCount": 6,
         "baselineCount": 0,
-        "increasedCount": 2,
-        "decreasedCount": 1,
-        "directionSplit": true,
+        "increasedCount": 1,
+        "decreasedCount": 2,
+        "directionSplit": false,
         "adjustmentSplit": true,
         "nearlyFlatShorts": false,
         "priorShortCount": 3,
-        "text": "BTC：多1／空3／空倉2；多加1、空加1、空回補1、持平3，多空分歧，調倉方向分歧。"
+        "text": "BTC：多0／空4／空倉2；空加1、空回補1、多轉空1、持平3，調倉方向分歧。"
       },
       "ETH": {
         "market": "ETH",
@@ -785,18 +783,18 @@
         },
         "actionCounts": {
           "unchanged": 3,
-          "add_short": 1,
-          "cover_short": 2
+          "add_short": 2,
+          "cover_short": 1
         },
         "comparedCount": 6,
         "baselineCount": 0,
-        "increasedCount": 2,
-        "decreasedCount": 1,
+        "increasedCount": 1,
+        "decreasedCount": 2,
         "directionSplit": false,
         "adjustmentSplit": true,
         "nearlyFlatShorts": false,
         "priorShortCount": 4,
-        "text": "ETH：多0／空4／空倉2；空加1、空回補2、持平3，調倉方向分歧。"
+        "text": "ETH：多0／空4／空倉2；空加2、空回補1、持平3，調倉方向分歧。"
       },
       "xyz:GOLD": {
         "market": "xyz:GOLD",
@@ -807,29 +805,28 @@
           "unknown": 0
         },
         "actionCounts": {
-          "add_short": 2,
-          "unchanged": 2,
-          "reduce_long": 1,
-          "add_long": 1
+          "cover_short": 1,
+          "unchanged": 3,
+          "add_long": 2
         },
         "comparedCount": 6,
         "baselineCount": 0,
-        "increasedCount": 1,
-        "decreasedCount": 3,
+        "increasedCount": 3,
+        "decreasedCount": 0,
         "directionSplit": true,
-        "adjustmentSplit": true,
+        "adjustmentSplit": false,
         "nearlyFlatShorts": false,
         "priorShortCount": 2,
-        "text": "GOLD：多2／空2／空倉2；多加1、多減1、空加2、持平2，多空分歧，調倉方向分歧。"
+        "text": "GOLD：多2／空2／空倉2；多加2、空回補1、持平3，多空分歧。"
       }
     },
-    "btcAlignment": "BTC：多1／空3／空倉2；多加1、空加1、空回補1、持平3，多空分歧，調倉方向分歧。",
+    "btcAlignment": "BTC：多0／空4／空倉2；空加1、空回補1、多轉空1、持平3，調倉方向分歧。",
     "nearlyFlatShorts": false,
     "goldDirectionSplit": true,
-    "goldAdjustmentSplit": true,
+    "goldAdjustmentSplit": false,
     "scope": "僅6個可見地址及本期數量比較，不代表全市場或完整資產組合。"
   },
-  "strategyAsOf": "2026-12-18T06:24:28.000Z",
+  "strategyAsOf": "2026-12-19T06:01:51.000Z",
   "strategyStatus": "六個地址策略資料已增量更新，近30天覆蓋完整。 本次 2 次SQL。",
   "usage": {
     "sqlCalls": 2,
@@ -837,11 +834,11 @@
   },
   "forecastTracking": {
     "schemaVersion": 1,
-    "evaluatedAt": "2026-12-18T06:24:35.869Z",
+    "evaluatedAt": "2026-12-19T06:01:58.572Z",
     "registryAsOf": "2026-11-18",
     "priceAsOf": {
-      "BTC": "2026-12-18T06:24:32.708Z",
-      "GOLD": "2026-12-18T06:24:32.708Z"
+      "BTC": "2026-12-19T06:01:56.437Z",
+      "GOLD": "2026-12-19T06:01:56.437Z"
     },
     "nodes": [
       {
@@ -882,10 +879,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid BTC perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 45034.5,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 47077.5,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -935,19 +932,19 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid BTC perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 45034.5,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 47077.5,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
         "referenceTouchObserved": false,
         "firstReferenceTouch": null,
-        "referenceObservationCount": 17,
+        "referenceObservationCount": 18,
         "lastObservation": {
-          "quoteAsOf": "2026-12-18T06:24:32.708Z",
-          "priceUsd": 45034.5,
+          "quoteAsOf": "2026-12-19T06:01:56.437Z",
+          "priceUsd": 47077.5,
           "instrument": "Hyperliquid BTC perpetual midpoint"
         },
         "observationUpdate": "new_snapshot"
@@ -988,10 +985,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid BTC perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 45034.5,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 47077.5,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -1038,12 +1035,12 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
-        "gapUsd": 175.55000000000018,
-        "requiredMovePct": -4.776155949449745,
+        "quoteAgeHours": 0.0005930555555555555,
+        "gapUsd": 159.75,
+        "requiredMovePct": -4.3650522576678785,
         "referenceWithinThreshold": false,
         "referenceTouchObserved": false,
         "firstReferenceTouch": null,
@@ -1091,10 +1088,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -1143,19 +1140,19 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
         "referenceTouchObserved": false,
         "firstReferenceTouch": null,
-        "referenceObservationCount": 17,
+        "referenceObservationCount": 18,
         "lastObservation": {
-          "quoteAsOf": "2026-12-18T06:24:32.708Z",
-          "priceUsd": 3675.55,
+          "quoteAsOf": "2026-12-19T06:01:56.437Z",
+          "priceUsd": 3659.75,
           "instrument": "Hyperliquid xyz:GOLD perpetual midpoint"
         },
         "observationUpdate": "new_snapshot"
@@ -1195,10 +1192,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -1245,10 +1242,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -1294,10 +1291,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -1342,10 +1339,10 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
+        "quoteAgeHours": 0.0005930555555555555,
         "gapUsd": null,
         "requiredMovePct": null,
         "referenceWithinThreshold": null,
@@ -1397,12 +1394,12 @@
         "sourceMarketComparable": false,
         "referenceInstrument": "Hyperliquid xyz:GOLD perpetual midpoint",
         "referenceStatus": "available",
-        "referencePriceUsd": 3675.55,
-        "quoteAsOf": "2026-12-18T06:24:32.708Z",
+        "referencePriceUsd": 3659.75,
+        "quoteAsOf": "2026-12-19T06:01:56.437Z",
         "quoteOlderCalendarDay": false,
-        "quoteAgeHours": 0.0008780555555555555,
-        "gapUsd": 175.55000000000018,
-        "requiredMovePct": -4.776155949449745,
+        "quoteAgeHours": 0.0005930555555555555,
+        "gapUsd": 159.75,
+        "requiredMovePct": -4.3650522576678785,
         "referenceWithinThreshold": false,
         "referenceTouchObserved": false,
         "firstReferenceTouch": null,
@@ -1411,7 +1408,7 @@
         "observationUpdate": "outside_window"
       }
     ],
-    "report": "影片預測節點參考。參考價截至2026/12/18 14:24（台灣）。\n\n近期沒有可核對的黃金價位節點。\n\n黃金時間節點：黃金低點後上行至2027年2月（窗口進行中）；黃金2027年2月後回落至5月（尚未到期）。粗窗口不作二元勝負判定。\n\nBTC時間節點：BTC偏弱至12月初／候選低點（窗口結束，待同口徑核對）；BTC候選低點後反彈至2027年2月（窗口進行中）。粗窗口不作二元勝負判定。\n\nETH：影片沒有獨立預測節點。價格是Hyperliquid永續中間價，黃金不是影片GC期貨口徑；缺少原市場完整日內高低，不能證明曾／未觸價。預測不是底部確認。",
+    "report": "影片預測節點參考。參考價截至2026/12/19 14:01（台灣）。\n\n近期沒有可核對的黃金價位節點。\n\n黃金時間節點：黃金低點後上行至2027年2月（窗口進行中）；黃金2027年2月後回落至5月（尚未到期）。粗窗口不作二元勝負判定。\n\nBTC時間節點：BTC偏弱至12月初／候選低點（窗口結束，待同口徑核對）；BTC候選低點後反彈至2027年2月（窗口進行中）。粗窗口不作二元勝負判定。\n\nETH：影片沒有獨立預測節點。價格是Hyperliquid永續中間價，黃金不是影片GC期貨口徑；缺少原市場完整日內高低，不能證明曾／未觸價。預測不是底部確認。",
     "limitations": [
       "每日Hyperliquid參考快照不是影片原市場的完整盤中高低資料，沒有精確命中／失準判定。",
       "未記錄參考觸價不等於盤中未達；回補空單、ETF流量或底部規則不證明影片預測成立。",
