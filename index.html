@@ -854,11 +854,13 @@ const CONFIG = {
       '<div class="analysis-sources"><a href="https://www.kitco.com/charts/gold" target="_blank" rel="noopener noreferrer">Kitco現貨報價</a><a href="https://www.gold.org/download/file/21448/WMM_30_Nov_2026_Dollar-done-for_now.pdf" target="_blank" rel="noopener noreferrer">WGC報告（第6、15頁）</a></div></section>';
   }
   function analysisPanel(user) {
+    // Standalone consumers render the whole panel. The dashboard has a persistent slot below trades.
+    const timeline = globalThis.document?.getElementById('analysis-end') ? '' : forecastTimelinePanel();
     const entry = reports?.[user.toLowerCase()];
-    if (!entry) return '<div class="empty">'+(reportError?'分析載入失敗，請重新整理。':reports?'此地址尚無日報，新名單等待雲端分析完成。':'分析載入中…')+'</div>'+whaleOverviewPanel()+goldTrendPanel();
+    if (!entry) return '<div class="empty">'+(reportError?'分析載入失敗，請重新整理。':reports?'此地址尚無日報，新名單等待雲端分析完成。':'分析載入中…')+'</div>'+whaleOverviewPanel()+goldTrendPanel()+timeline;
     const time = new Date(entry.updatedAt).toLocaleString("zh-TW",{timeZone:"Asia/Taipei",hour12:false});
     const combined = combinedReport?.report && CONFIG.traders.every(trader => reports?.[trader.user]) ? '<hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><strong>六個地址綜合結論</strong><div class="small muted">'+esc(new Date(combinedReport.updatedAt).toLocaleString("zh-TW",{timeZone:"Asia/Taipei",hour12:false}))+' 台灣時間</div><div style="white-space:pre-line;line-height:1.65;margin-top:8px">'+esc(combinedReport.report)+'</div>' : '';
-    return '<nav class="analysis-jumps" aria-label="分析頁快速閱讀"><a href="#whale-overview">六地址總覽</a><a href="#gold-trend">黃金壓力與站穩條件</a><a href="#forecast-outlook">預測時間軸與查核</a></nav><div id="address-analysis" style="scroll-margin-top:110px">'+analysisFreshness(entry)+'<div class="analysis-meta">'+esc(entry.name)+' · '+esc(time)+' 台灣時間</div><div style="white-space:pre-line;line-height:1.65;margin-top:8px">'+esc(entry.report)+'</div></div>'+whaleOverviewPanel()+combined+goldTrendPanel();
+    return '<nav class="analysis-jumps" aria-label="分析頁快速閱讀"><a href="#whale-overview">六地址總覽</a><a href="#gold-trend">黃金壓力與站穩條件</a><a href="#forecast-outlook">預測時間軸與查核</a></nav><div id="address-analysis" style="scroll-margin-top:110px">'+analysisFreshness(entry)+'<div class="analysis-meta">'+esc(entry.name)+' · '+esc(time)+' 台灣時間</div><div style="white-space:pre-line;line-height:1.65;margin-top:8px">'+esc(entry.report)+'</div></div>'+whaleOverviewPanel()+combined+goldTrendPanel()+timeline;
   }
   const requestedView = new URLSearchParams(location.search).get("tab");
   let sortKey = ["value", "pnl", "coin", "ops", "analysis"].includes(requestedView) ? requestedView : store.get("hl.sort", "value");
